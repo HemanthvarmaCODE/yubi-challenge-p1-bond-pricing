@@ -1,0 +1,24 @@
+services:
+  mongo:
+    image: mongo:7.0.14
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  bond-engine:
+    build: .
+    depends_on:
+      - mongo
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      SHARD_COUNT: "4"
+      VERIFICATION_RATE: "0.1"
+      MONGO_URI: "mongodb://mongo:27017/yubi_bond_engine"
+    command: ["npm", "start"]
+
+volumes:
+  mongo_data:
