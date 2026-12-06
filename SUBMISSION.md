@@ -2,7 +2,7 @@
 **Candidate Name:** Mudunuri Hemanth Varma  
 **Institution & Roll Identifier:** VIT Vellore | 23BCI0133  
 **GitHub Repository Link:** https://github.com/HemanthvarmaCODE/yubi-challenge-p1-bond-pricing  
-**Target Commit Hash:** `93e41699e5499fed4529077c5b7b94741113e211`  
+**Target Commit Hash:** `dcb0f1413aacc863ee86c63bc8fd62144dedcb89`  
 
 ## 1. Problem Definition
 Institutional fixed-income desks must price thousands of concurrent requests across diverse instruments (fixed, zero-coupon, step-up, floating-rate, amortizing, callable) under strict calendar, day-count, and compounding rules. The core engineering challenge is combining **high-throughput burst scaling** with **deterministic decimal precision**—preventing IEEE-754 rounding drift, eliminating redundant work across duplicate requests, isolating interactive latency from bulk batches, and modeling per-customer **price elasticity of demand**.
